@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Computing",
+  "description": "Flagship US computer showroom for precision workstations, custom rigs, and studio hardware.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
